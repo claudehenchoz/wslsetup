@@ -61,7 +61,6 @@ if (-not (Test-Path $outputDir)) {
 $Utf8NoBomEncoding = New-Object System.Text.UTF8Encoding $False
 [System.IO.File]::WriteAllLines($cloudInitPath, $cloudInitYaml, $Utf8NoBomEncoding)
 
-
 Write-Host "Cloud-init file generated successfully at: $cloudInitPath" -ForegroundColor Green
 Write-Host ""
 Write-Host "Configuration details:" -ForegroundColor Cyan
